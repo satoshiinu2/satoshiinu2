@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://github.com/satoshiinu2.png" width="48" height="48" style="border-radius: 50%; vertical-align: middle;" /> satoshiinu
+    <img src="avatar.png" width="35" height="35" /> satoshiinu
 </h1>
 
 <h3 align="center">
