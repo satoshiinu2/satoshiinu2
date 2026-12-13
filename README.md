@@ -8,7 +8,7 @@
 
 <img height="12" />
 
-![My Skills](https://skillicons.dev/icons?i=rust,zig,c,cpp,cs,ts,nodejs,nextjs,nginx,swift,qt,cmake,git,arch,zed)
+![My Skills](https://skillicons.dev/icons?i=rust,zig,c,cpp,cs,ts,nodejs,nextjs,nginx,swift,qt,cmake,git,arch,zed&perline=8)
 
 <img height="12" />
 
