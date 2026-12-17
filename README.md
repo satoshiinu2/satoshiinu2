@@ -12,5 +12,5 @@
 
 <img height="12" />
 
-![satoshiinu2's GitHub stats](https://github-readme-stats-satoshiinu.vercel.app/api?username=satoshiinu2&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats-satoshiinu.vercel.app/api/top-langs/?username=satoshiinu2&layout=compact&theme=tokyonight)
+![satoshiinu2's GitHub stats](https://github-stats-extended.vercel.app/api?username=satoshiinu2&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=satoshiinu2&layout=compact&theme=tokyonight)
